@@ -1,4 +1,4 @@
-package com.delivery.mspaymentservice;
+package com.example.mspaymentservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
